@@ -1,0 +1,1 @@
+![casos-de-uso](https://github.com/Biz1999/ticket-machine/blob/master/docs/images/v1/diagrama_casos_de_uso.jpg)
