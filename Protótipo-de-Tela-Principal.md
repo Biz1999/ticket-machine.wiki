@@ -1,0 +1,1 @@
+![prototipo](https://github.com/Biz1999/ticket-machine/blob/master/docs/images/v1/prototipo.jpg)
