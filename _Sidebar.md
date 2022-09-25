@@ -1,6 +1,7 @@
 ### Ticket Machine
 
 * [Home](https://github.com/Biz1999/ticket-machine/wiki)
+* [Equipe](https://github.com/Biz1999/ticket-machine/wiki/Equipe)
 
 ### Diagramas:
 * [Diagrama de Casos de Uso](https://github.com/Biz1999/ticket-machine/wiki/Diagrama-de-Casos-de-Uso)
